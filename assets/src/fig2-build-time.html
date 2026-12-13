@@ -1,0 +1,25 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+.frame{width:1280px;height:470px;padding:44px 56px}
+h2{font:700 26px Inter;letter-spacing:-.02em}
+.sub{font:400 15px Inter;color:var(--text-secondary);margin:6px 0 34px}
+.r{display:grid;grid-template-columns:150px 1fr 190px;align-items:center;gap:16px;margin-bottom:26px}
+.r .n{font:500 17px 'JetBrains Mono'}
+.track{position:relative;height:34px;background:#1d1d1d;border-radius:6px}
+.fill{height:34px;border-radius:6px}
+.range{position:absolute;top:50%;height:2px;background:var(--text-primary);transform:translateY(-50%)}
+.range i{position:absolute;top:-6px;width:2px;height:14px;background:var(--text-primary)}
+.v{font:700 22px 'JetBrains Mono'} .v small{font:400 12px 'JetBrains Mono';color:var(--text-secondary);display:block}
+.axis{display:grid;grid-template-columns:150px 1fr 190px;gap:16px;font:400 12px 'JetBrains Mono';color:var(--text-tertiary)}
+.axis div{display:flex;justify-content:space-between}
+.foot{position:absolute;left:56px;bottom:26px;max-width:1160px}
+</style></head><body><div class="frame">
+<h2>Build time for the whole workbook</h2>
+<div class="sub">Median of 20 builds per language after one warm-up. Line = min to max. 19 itinerary rows, 10 sheets, one chart.</div>
+<!-- scale: 0..400 ms over the track width -->
+<div class="r"><div class="n">en</div><div class="track"><div class="fill" style="width:44.25%;background:var(--haiku)"></div><div class="range" style="left:40.25%;width:15.75%"><i style="left:0"></i><i style="right:0"></i></div></div><div class="v">177 ms<small>161 to 224</small></div></div>
+<div class="r"><div class="n">ko</div><div class="track"><div class="fill" style="width:50.5%;background:var(--opus)"></div><div class="range" style="left:38.5%;width:44.75%"><i style="left:0"></i><i style="right:0"></i></div></div><div class="v">202 ms<small>154 to 333</small></div></div>
+<div class="r"><div class="n">ja</div><div class="track"><div class="fill" style="width:45.75%;background:var(--sonnet)"></div><div class="range" style="left:40.5%;width:22.5%"><i style="left:0"></i><i style="right:0"></i></div></div><div class="v">183 ms<small>162 to 252</small></div></div>
+<div class="axis"><span></span><div><span>0 ms</span><span>100</span><span>200</span><span>300</span><span>400</span></div><span></span></div>
+<div class="foot">AMD Ryzen 9 7950X3D · Windows 11 · Python 3.12.8 · includes drawing the pixel banner and the pin sketch · 2026-12-14. Run-to-run medians moved between 164 and 223 ms on this PC, so read it as "about 0.2 s".</div>
+</div></body></html>

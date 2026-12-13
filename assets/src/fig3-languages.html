@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+.frame{width:1280px;height:690px;padding:34px 40px}
+.top,.grid{position:relative;z-index:1}
+.top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:18px}
+.top h2{font:700 26px Inter;letter-spacing:-.02em}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;height:590px}
+.shot{display:flex;flex-direction:column;overflow:hidden;border-radius:12px;border:1px solid var(--line);background:var(--surface-1)}
+.img{flex:1;overflow:hidden;background:#fff;min-height:0}
+.img img{display:block;width:100%;}
+.cap{height:34px;display:flex;align-items:center;padding:0 12px;font:600 12px 'JetBrains Mono';color:var(--haiku)}
+</style></head><body><div class="frame">
+<div class="top"><h2>Same JSON, three label languages</h2><span class="eyebrow">tripxl build trip.json --lang en | ko | ja</span></div>
+<div class="grid">
+  <div class="shot"><div class="img"><img src="../previews/01_home.png"></div><div class="cap">--lang en · Calibri</div></div>
+  <div class="shot"><div class="img"><img src="../previews/home_ko.png"></div><div class="cap">--lang ko · Malgun Gothic</div></div>
+  <div class="shot"><div class="img"><img src="../previews/home_ja.png"></div><div class="cap">--lang ja · Yu Gothic</div></div>
+</div>
+</div></body></html>

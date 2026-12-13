@@ -1,0 +1,53 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+.frame{width:960px;height:540px;padding:34px 40px}
+.top{position:absolute;left:40px;top:30px;right:40px;display:flex;justify-content:space-between;align-items:baseline}
+.top h2{font:700 22px Inter;letter-spacing:-.01em}
+.js{position:absolute;left:40px;top:84px;width:380px;height:340px;padding:18px 20px}
+.js pre{margin-top:12px;font:400 12.5px/1.6 'JetBrains Mono';color:#cfcfcf;white-space:pre;overflow:hidden;height:300px}
+.k{color:var(--opus)} .s{color:var(--sonnet)} .n{color:var(--haiku)}
+.arrow{position:absolute;left:432px;top:226px;width:100px;text-align:center;font:600 12px 'JetBrains Mono';color:var(--text-secondary)}
+.arrow b{display:block;font-size:28px;color:var(--haiku);margin-top:4px}
+.xl{position:absolute;left:540px;top:84px;width:380px;height:340px;overflow:hidden;background:#fff;padding:0}
+.xl img{display:block;width:100%;position:absolute;left:0;top:0}
+.xl .cover{position:absolute;left:0;right:0;bottom:0;background:var(--surface-1)}
+.meter{position:absolute;left:40px;right:40px;bottom:30px;height:78px;padding:14px 20px;display:grid;grid-template-columns:repeat(6,1fr);gap:10px;align-items:center}
+.meter .v{font:700 24px 'JetBrains Mono'} .meter .l{font:400 11px 'JetBrains Mono';color:var(--text-secondary);margin-bottom:4px}
+</style></head><body><div class="frame">
+<div class="top"><h2>You write the data. Excel gets the design.</h2><span class="eyebrow">xlsx-trip-planner</span></div>
+<div class="card js"><div class="eyebrow">trip.json</div><pre id="js"></pre></div>
+<div class="arrow">tripxl build<b id="ar">→</b></div>
+<div class="card xl"><img src="../previews/01_home.png"><div class="cover" id="cv"></div></div>
+<div class="card meter" id="m"></div>
+</div>
+<script>
+const JSON_LINES=[
+ `<span class="k">{</span> <span class="k">"title"</span>: <span class="s">"Kyoto in 4 days"</span>,`,
+ `  <span class="k">"start"</span>: <span class="s">"2027-04-06"</span>, <span class="k">"end"</span>: <span class="s">"2027-04-09"</span>,`,
+ `  <span class="k">"home_currency"</span>: <span class="s">"USD"</span>,`,
+ `  <span class="k">"trip_currency"</span>: <span class="s">"JPY"</span>, <span class="k">"fx"</span>: <span class="n">6.7</span>,`,
+ `  <span class="k">"itinerary"</span>: [`,
+ `    { <span class="k">"day"</span>: <span class="n">2</span>, <span class="k">"time"</span>: <span class="s">"07:30"</span>,`,
+ `      <span class="k">"place"</span>: <span class="s">"Fushimi Inari Taisha"</span>,`,
+ `      <span class="k">"kind"</span>: <span class="s">"sightseeing"</span>, <span class="k">"cost"</span>: <span class="n">0</span>,`,
+ `      <span class="k">"lat"</span>: <span class="n">34.9671</span>, <span class="k">"lng"</span>: <span class="n">135.7727</span> },`,
+ `    ... <span class="n">19</span> rows`,
+ `  ],`,
+ `  <span class="k">"food"</span>: [ ... ], <span class="k">"stay"</span>: [ ... ],`,
+ `  <span class="k">"transport"</span>: [ ... ], <span class="k">"budget"</span>: [ ... ]`,
+ `<span class="k">}</span>`,
+];
+const M=[["tables",9],["dropdowns",9],["cond. formats",16],["charts",1],["sparklines",1],["links",117]];
+document.getElementById('m').innerHTML=M.map((m,i)=>`<div><div class="l">${m[0]}</div><div class="v" id="v${i}" style="color:var(--${['haiku','opus','sonnet','fable','haiku','opus'][i]})">0</div></div>`).join('');
+const ease=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, clamp=x=>Math.max(0,Math.min(1,x));
+function render(t){ // loop 9s: type JSON 0-3.2s, arrow, reveal 3.6-6.4s, hold
+  const n=Math.floor(clamp(t/3.2)*JSON_LINES.length+0.0001);
+  document.getElementById('js').innerHTML=JSON_LINES.slice(0,Math.min(JSON_LINES.length,n+ (t>0.1?1:0))).join("\n");
+  const a=clamp((t-3.2)/0.4); document.getElementById('ar').style.opacity=.3+.7*a; document.getElementById('ar').style.transform=`translateX(${(t>3.2&&t<3.6?(t-3.2)*30:12)}px)`;
+  const r=ease(clamp((t-3.6)/2.8));
+  document.getElementById('cv').style.height=(100*(1-r))+'%';
+  M.forEach((m,i)=>{document.getElementById('v'+i).textContent=Math.round(m[1]*r)});
+  const out=clamp((t-8.6)/0.4); document.querySelector('.frame').style.opacity=1-0.0*out;
+}
+render(0);
+</script></body></html>

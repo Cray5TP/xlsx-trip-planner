@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+.frame{width:1280px;height:440px;padding:44px 56px}
+h2{font:700 26px Inter;letter-spacing:-.02em}
+.sub{font:400 15px Inter;color:var(--text-secondary);margin:6px 0 26px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.card{padding:22px 24px}
+.card h3{font:600 13px 'JetBrains Mono';color:var(--text-secondary);margin-bottom:14px;letter-spacing:.02em}
+pre{font:400 15px/1.65 'JetBrains Mono';color:#cfcfcf;white-space:pre-wrap}
+.bad{color:var(--sonnet)} .ok{color:var(--haiku)} .d{color:var(--text-tertiary)} .k{color:var(--opus)}
+.foot{position:absolute;left:56px;bottom:26px}
+</style></head><body><div class="frame">
+<h2>Mistakes are reported by field, all at once</h2>
+<div class="sub">Validation runs before anything is written. Nothing is created when the file is invalid.</div>
+<div class="cols">
+<div class="card"><h3>bad.json (2 mistakes)</h3><pre><span class="d">{</span> <span class="k">"title"</span>: "x", <span class="k">"city"</span>: "Kyoto", ...
+  <span class="k">"itinerary"</span>: [{
+    <span class="k">"day"</span>: 1, <span class="k">"date"</span>: "2027-04-06",
+    <span class="k">"time"</span>: <span class="bad">"9am"</span>,
+    <span class="k">"kind"</span>: <span class="bad">"museum"</span>,
+    ... }]
+<span class="d">}</span></pre></div>
+<div class="card"><h3>$ tripxl build bad.json</h3><pre><span class="bad">tripxl: invalid trip file, 2 problems:</span>
+  itinerary[0].kind: 'museum' is not one of
+    food, transport, sightseeing, stay, shopping
+  itinerary[0].time: '9am' does not match
+    '^\d{1,2}:\d{2}$'
+<span class="d">exit code 1, no .xlsx written</span></pre></div>
+</div>
+<div class="foot">Real output of tripxl 0.1.0. Also checked: end before start, budget currency, pass legs that match no transport leg, lat without lng.</div>
+</div></body></html>

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tripxl"
+version = "0.1.0"
+description = "Turn a trip JSON file into a polished, macro-free Excel planner (tables, dropdowns, charts, sparklines)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["xlsxwriter>=3.1", "pillow>=10", "jsonschema>=4.18", "openpyxl>=3.1"]
+
+[project.optional-dependencies]
+preview = ["pymupdf", "pywin32; sys_platform == 'win32'"]
+test = ["pytest"]
+
+[project.scripts]
+tripxl = "tripxl.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+tripxl = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+filterwarnings = ["ignore:.*extension is not supported:UserWarning"]  # openpyxl drops sparklines/ext cf on read; the file itself is fine

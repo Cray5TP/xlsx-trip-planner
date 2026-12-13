@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-14",
+  "machine": {
+    "cpu": "AMD Ryzen 9 7950X3D 16-Core Processor",
+    "python": "3.12.8",
+    "os": "Windows-11-10.0.26300-SP0",
+    "xlsxwriter": "3.3.1",
+    "pillow": "13.0.0"
+  },
+  "example": {
+    "itinerary_rows": 19,
+    "food": 4,
+    "stay": 3,
+    "transport_legs": 8,
+    "budget_items": 8
+  },
+  "runs": 20,
+  "build": {
+    "en": {
+      "median_ms": 177,
+      "min_ms": 161,
+      "max_ms": 224
+    },
+    "ko": {
+      "median_ms": 202,
+      "min_ms": 154,
+      "max_ms": 333
+    },
+    "ja": {
+      "median_ms": 183,
+      "min_ms": 162,
+      "max_ms": 252
+    }
+  },
+  "features": {
+    "sheets": 10,
+    "tables": 9,
+    "data_validations": 9,
+    "conditional_format_ranges": 16,
+    "conditional_format_rules": 41,
+    "charts": 1,
+    "sparklines": 1,
+    "hyperlink_formulas": 95,
+    "hyperlink_cells": 22,
+    "formulas": 241,
+    "defined_names": 2,
+    "images": 1,
+    "has_vba_project": false,
+    "file_size_kb": 59.2
+  },
+  "excel_check": {
+    "excel_version": "16.0",
+    "recalculated_ok": true,
+    "formula_error_cells": 0
+  },
+  "native_feature_total": 153
+}

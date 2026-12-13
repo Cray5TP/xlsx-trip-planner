@@ -1,0 +1,28 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+.frame{width:1280px;height:720px;padding:30px 40px}
+.top,.grid{position:relative;z-index:1}
+.top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:18px}
+.top h2{font:700 26px Inter;letter-spacing:-.02em}
+.grid{display:grid;grid-template-columns:400px 1fr;gap:18px;height:610px}
+.shot{display:flex;flex-direction:column;overflow:hidden;border-radius:12px;border:1px solid var(--line);background:var(--surface-1);min-height:0}
+.img{flex:1;overflow:hidden;background:#fff;min-height:0}
+.img img{display:block;width:100%}
+.cap{height:30px;display:flex;align-items:center;padding:0 12px;font:500 12px 'JetBrains Mono';color:var(--text-secondary)}
+.cap b{color:var(--haiku);font-weight:600;margin-right:8px}
+.right{display:grid;grid-template-rows:290px 1fr;gap:18px;min-height:0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;min-height:0}
+.bot img{margin-top:-0px}
+</style></head><body><div class="frame">
+<div class="top"><h2>The sheets it builds, rendered by real Excel 16.0</h2><span class="eyebrow">example trip · 10 sheets · 0 formula errors</span></div>
+<div class="grid">
+  <div class="shot"><div class="img"><img src="../previews/01_home.png"></div><div class="cap"><b>Home</b>inputs, budget cards, today's plan</div></div>
+  <div class="right">
+    <div class="shot"><div class="img"><img src="../previews/02_itinerary.png"></div><div class="cap"><b>Itinerary</b>day summary, filters, color chips, data bars</div></div>
+    <div class="pair">
+      <div class="shot"><div class="img"><img src="../previews/06_transport.png"></div><div class="cap"><b>Transport</b>pass profit check</div></div>
+      <div class="shot"><div class="img"><img src="../previews/07_budget.png" style="margin-top:-135px"></div><div class="cap"><b>Budget</b>doughnut chart</div></div>
+    </div>
+  </div>
+</div>
+</div></body></html>

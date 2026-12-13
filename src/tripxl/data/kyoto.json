@@ -1,0 +1,611 @@
+{
+ "title": "Kyoto in 4 days",
+ "subtitle": "Sample trip for tripxl · every place price and time below is made up",
+ "lang": "en",
+ "start": "2027-04-06",
+ "end": "2027-04-09",
+ "city": "Kyoto",
+ "accent": "#1F5C8B",
+ "home_currency": "USD",
+ "trip_currency": "JPY",
+ "fx": 6.7,
+ "fx_per": 1000,
+ "people": 2,
+ "pixel_art": null,
+ "note": "Fictional sample data. Check opening hours and prices on official sites before you travel.",
+ "itinerary": [
+  {
+   "day": 1,
+   "date": "2027-04-06",
+   "time": "11:00",
+   "place": "Kansai Airport",
+   "todo": "Immigration and baggage",
+   "kind": "transport",
+   "move": "Walk",
+   "minutes": 50,
+   "cost": 0,
+   "reserve": "not_needed",
+   "memo": "Set up the eSIM before landing"
+  },
+  {
+   "day": 1,
+   "date": "2027-04-06",
+   "time": "12:30",
+   "place": "Kyoto Station",
+   "todo": "Limited express to the city",
+   "kind": "transport",
+   "move": "Train",
+   "minutes": 80,
+   "cost": 3000,
+   "reserve": "recommended",
+   "lat": 34.9858,
+   "lng": 135.7588,
+   "memo": "Reserved seat costs extra"
+  },
+  {
+   "day": 1,
+   "date": "2027-04-06",
+   "time": "15:00",
+   "place": "Hotel near Kyoto Station",
+   "todo": "Drop bags, check in",
+   "kind": "stay",
+   "move": "Walk",
+   "minutes": 20,
+   "cost": 0,
+   "reserve": "required",
+   "lat": 34.987,
+   "lng": 135.76,
+   "memo": "Bags only if before check-in"
+  },
+  {
+   "day": 1,
+   "date": "2027-04-06",
+   "time": "16:30",
+   "place": "Kyoto Tower",
+   "todo": "Observation deck at sunset",
+   "kind": "sightseeing",
+   "move": "Walk",
+   "minutes": 60,
+   "cost": 900,
+   "reserve": "not_needed",
+   "lat": 34.9875,
+   "lng": 135.7592
+  },
+  {
+   "day": 1,
+   "date": "2027-04-06",
+   "time": "18:30",
+   "place": "Kyoto Station area",
+   "todo": "Ramen dinner",
+   "kind": "food",
+   "move": "Walk",
+   "minutes": 70,
+   "cost": 1200,
+   "reserve": "walk_in",
+   "lat": 34.9855,
+   "lng": 135.759,
+   "memo": "Queue is shorter after 20:00"
+  },
+  {
+   "day": 2,
+   "date": "2027-04-07",
+   "time": "07:30",
+   "place": "Fushimi Inari Taisha",
+   "todo": "Walk the torii gates early",
+   "kind": "sightseeing",
+   "move": "Train",
+   "minutes": 150,
+   "cost": 0,
+   "reserve": "not_needed",
+   "lat": 34.9671,
+   "lng": 135.7727,
+   "memo": "Go before 8:00 to avoid crowds"
+  },
+  {
+   "day": 2,
+   "date": "2027-04-07",
+   "time": "11:00",
+   "place": "Kiyomizu-dera",
+   "todo": "Temple terrace and old streets",
+   "kind": "sightseeing",
+   "move": "Bus",
+   "minutes": 120,
+   "cost": 500,
+   "reserve": "not_needed",
+   "lat": 34.9949,
+   "lng": 135.785
+  },
+  {
+   "day": 2,
+   "date": "2027-04-07",
+   "time": "13:30",
+   "place": "Gion",
+   "todo": "Lunch, then a walk along Hanamikoji",
+   "kind": "food",
+   "move": "Walk",
+   "minutes": 90,
+   "cost": 2500,
+   "reserve": "recommended",
+   "lat": 35.0037,
+   "lng": 135.7756
+  },
+  {
+   "day": 2,
+   "date": "2027-04-07",
+   "time": "16:00",
+   "place": "Nishiki Market",
+   "todo": "Snacks and souvenirs",
+   "kind": "shopping",
+   "move": "Bus",
+   "minutes": 90,
+   "cost": 3000,
+   "reserve": "not_needed",
+   "lat": 35.005,
+   "lng": 135.7649,
+   "memo": "Many stalls close by 18:00"
+  },
+  {
+   "day": 2,
+   "date": "2027-04-07",
+   "time": "19:00",
+   "place": "Pontocho alley",
+   "todo": "Dinner by the river",
+   "kind": "food",
+   "move": "Walk",
+   "minutes": 100,
+   "cost": 5000,
+   "reserve": "required",
+   "lat": 35.0045,
+   "lng": 135.7708,
+   "memo": "Book a day ahead"
+  },
+  {
+   "day": 3,
+   "date": "2027-04-08",
+   "time": "08:30",
+   "place": "Arashiyama Bamboo Grove",
+   "todo": "Quiet walk before the crowds",
+   "kind": "sightseeing",
+   "move": "Train",
+   "minutes": 120,
+   "cost": 0,
+   "reserve": "not_needed",
+   "lat": 35.017,
+   "lng": 135.671
+  },
+  {
+   "day": 3,
+   "date": "2027-04-08",
+   "time": "11:00",
+   "place": "Togetsukyo Bridge",
+   "todo": "River view and tofu lunch",
+   "kind": "food",
+   "move": "Walk",
+   "minutes": 90,
+   "cost": 2200,
+   "reserve": "walk_in",
+   "lat": 35.0094,
+   "lng": 135.6778
+  },
+  {
+   "day": 3,
+   "date": "2027-04-08",
+   "time": "14:00",
+   "place": "Kinkaku-ji",
+   "todo": "Golden Pavilion",
+   "kind": "sightseeing",
+   "move": "Bus",
+   "minutes": 75,
+   "cost": 500,
+   "reserve": "not_needed",
+   "lat": 35.0394,
+   "lng": 135.7292
+  },
+  {
+   "day": 3,
+   "date": "2027-04-08",
+   "time": "16:30",
+   "place": "Nijo Castle",
+   "todo": "Palace halls and gardens",
+   "kind": "sightseeing",
+   "move": "Bus",
+   "minutes": 90,
+   "cost": 800,
+   "reserve": "not_needed",
+   "lat": 35.0142,
+   "lng": 135.7482,
+   "memo": "Last entry 16:00"
+  },
+  {
+   "day": 3,
+   "date": "2027-04-08",
+   "time": "19:00",
+   "place": "Shijo-Kawaramachi",
+   "todo": "Izakaya dinner",
+   "kind": "food",
+   "move": "Bus",
+   "minutes": 100,
+   "cost": 4000,
+   "reserve": "recommended",
+   "lat": 35.0039,
+   "lng": 135.7706
+  },
+  {
+   "day": 4,
+   "date": "2027-04-09",
+   "time": "09:00",
+   "place": "Ginkaku-ji",
+   "todo": "Silver Pavilion garden",
+   "kind": "sightseeing",
+   "move": "Bus",
+   "minutes": 60,
+   "cost": 500,
+   "reserve": "not_needed",
+   "lat": 35.027,
+   "lng": 135.7982
+  },
+  {
+   "day": 4,
+   "date": "2027-04-09",
+   "time": "10:30",
+   "place": "Philosopher's Path",
+   "todo": "Canal walk under the cherry trees",
+   "kind": "sightseeing",
+   "move": "Walk",
+   "minutes": 90,
+   "cost": 0,
+   "reserve": "not_needed",
+   "lat": 35.027,
+   "lng": 135.7957
+  },
+  {
+   "day": 4,
+   "date": "2027-04-09",
+   "time": "13:00",
+   "place": "Kyoto Station",
+   "todo": "Last shopping, then to the airport",
+   "kind": "shopping",
+   "move": "Bus",
+   "minutes": 60,
+   "cost": 6000,
+   "reserve": "not_needed",
+   "lat": 34.9858,
+   "lng": 135.7588
+  },
+  {
+   "day": 4,
+   "date": "2027-04-09",
+   "time": "15:00",
+   "place": "Kansai Airport",
+   "todo": "Check-in and departure",
+   "kind": "transport",
+   "move": "Train",
+   "minutes": 80,
+   "cost": 3000,
+   "reserve": "recommended"
+  }
+ ],
+ "food": [
+  {
+   "name": "Station Noodle House (sample)",
+   "menu": "Shoyu ramen",
+   "price": "JPY 900-1,400",
+   "reserve": "walk_in",
+   "best_time": "After 20:00",
+   "hours": "11:00-23:00",
+   "lat": 34.9855,
+   "lng": 135.759,
+   "url": "https://www.japan.travel/en/",
+   "source": "Sample · 2026-12-01"
+  },
+  {
+   "name": "Riverside Kaiseki (sample)",
+   "menu": "Seasonal set course",
+   "price": "JPY 4,500-8,000",
+   "reserve": "required",
+   "best_time": "18:00 seating",
+   "hours": "17:30-22:00 · Mon closed",
+   "lat": 35.0045,
+   "lng": 135.7708,
+   "url": "https://www.kyoto.travel/en/",
+   "source": "Sample · 2026-12-01"
+  },
+  {
+   "name": "Tofu Garden Cafe (sample)",
+   "menu": "Yudofu lunch set",
+   "price": "JPY 1,800-2,600",
+   "reserve": "queue",
+   "best_time": "11:00 opening",
+   "hours": "10:30-16:00",
+   "lat": 35.0094,
+   "lng": 135.6778,
+   "url": "https://www.kyoto.travel/en/",
+   "source": "Sample · 2026-12-01"
+  },
+  {
+   "name": "Back-alley Izakaya (sample)",
+   "menu": "Grilled skewers",
+   "price": "JPY 2,500-4,500",
+   "reserve": "recommended",
+   "best_time": "Weekdays 19:00",
+   "hours": "17:00-24:00",
+   "lat": 35.0039,
+   "lng": 135.7706,
+   "url": "https://www.japan.travel/en/",
+   "source": "Sample · 2026-12-01"
+  }
+ ],
+ "stay": [
+  {
+   "name": "Station Hotel (sample)",
+   "area": "Kyoto Station",
+   "why": "Direct line to the airport train",
+   "price": 165,
+   "walk_min": 3,
+   "check": "15:00 / 11:00",
+   "url": "https://www.japan.travel/en/",
+   "asof": "Searched Dec 1"
+  },
+  {
+   "name": "Kamo River Inn (sample)",
+   "area": "Kawaramachi",
+   "why": "Walk to Gion and Nishiki",
+   "price": 140,
+   "walk_min": 6,
+   "check": "15:00 / 10:00",
+   "url": "https://www.kyoto.travel/en/",
+   "asof": "Searched Dec 1"
+  },
+  {
+   "name": "Machiya Guesthouse (sample)",
+   "area": "Higashiyama",
+   "why": "Quiet old-town street",
+   "price": 120,
+   "walk_min": 12,
+   "check": "16:00 / 10:00",
+   "url": "https://www.kyoto.travel/en/",
+   "asof": "Searched Dec 1"
+  }
+ ],
+ "transport": [
+  {
+   "leg": "Kansai Airport → Kyoto Station",
+   "mode": "Limited express",
+   "minutes": 80,
+   "fare": 3000,
+   "reserve": "recommended",
+   "url": "https://www.japan.travel/en/"
+  },
+  {
+   "leg": "Kyoto Station → Fushimi Inari",
+   "mode": "Local train",
+   "minutes": 5,
+   "fare": 150,
+   "reserve": "not_needed",
+   "url": "https://www.japan.travel/en/"
+  },
+  {
+   "leg": "Fushimi Inari → Kiyomizu-dera",
+   "mode": "City bus",
+   "minutes": 35,
+   "fare": 230,
+   "reserve": "not_needed",
+   "url": "https://www.kyoto.travel/en/"
+  },
+  {
+   "leg": "Gion → Nishiki Market",
+   "mode": "City bus",
+   "minutes": 15,
+   "fare": 230,
+   "reserve": "not_needed",
+   "url": "https://www.kyoto.travel/en/"
+  },
+  {
+   "leg": "Kyoto Station → Arashiyama",
+   "mode": "Local train",
+   "minutes": 20,
+   "fare": 240,
+   "reserve": "not_needed",
+   "url": "https://www.japan.travel/en/"
+  },
+  {
+   "leg": "Arashiyama → Kinkaku-ji",
+   "mode": "City bus",
+   "minutes": 45,
+   "fare": 230,
+   "reserve": "not_needed",
+   "url": "https://www.kyoto.travel/en/"
+  },
+  {
+   "leg": "Kinkaku-ji → Nijo Castle",
+   "mode": "City bus",
+   "minutes": 30,
+   "fare": 230,
+   "reserve": "not_needed",
+   "url": "https://www.kyoto.travel/en/"
+  },
+  {
+   "leg": "Kyoto Station → Kansai Airport",
+   "mode": "Limited express",
+   "minutes": 80,
+   "fare": 3000,
+   "reserve": "recommended",
+   "url": "https://www.japan.travel/en/"
+  }
+ ],
+ "pass": {
+  "name": "Sample 1-day bus pass",
+  "price": 700,
+  "legs": [
+   "Fushimi Inari → Kiyomizu-dera",
+   "Gion → Nishiki Market",
+   "Arashiyama → Kinkaku-ji",
+   "Kinkaku-ji → Nijo Castle"
+  ]
+ },
+ "budget": [
+  [
+   "Flights",
+   900,
+   "USD"
+  ],
+  [
+   "Hotel (3 nights)",
+   420,
+   "USD"
+  ],
+  [
+   "Local transport",
+   9000,
+   "JPY"
+  ],
+  [
+   "Food",
+   38000,
+   "JPY"
+  ],
+  [
+   "Sights and tickets",
+   6000,
+   "JPY"
+  ],
+  [
+   "Shopping",
+   20000,
+   "JPY"
+  ],
+  [
+   "eSIM",
+   20,
+   "USD"
+  ],
+  [
+   "Buffer",
+   100,
+   "USD"
+  ]
+ ],
+ "checklist": [
+  [
+   "Passport",
+   "Valid for 6+ months"
+  ],
+  [
+   "Flight e-ticket",
+   "Save a screenshot"
+  ],
+  [
+   "Hotel confirmation",
+   ""
+  ],
+  [
+   "eSIM",
+   ""
+  ],
+  [
+   "Yen in cash",
+   "Many small shops are cash only"
+  ],
+  [
+   "Power bank",
+   "Carry-on only"
+  ],
+  [
+   "Plug adapter",
+   "Japan uses type A"
+  ],
+  [
+   "Light jacket",
+   "April evenings are cool"
+  ],
+  [
+   "Comfortable shoes",
+   ""
+  ],
+  [
+   "Travel insurance",
+   "Buy before departure"
+  ],
+  [
+   "IC card",
+   "For trains and buses"
+  ],
+  [
+   "Small tote bag",
+   ""
+  ]
+ ],
+ "checklist_done": [
+  "Passport",
+  "Flight e-ticket",
+  "Hotel confirmation"
+ ],
+ "discounts": [
+  {
+   "name": "Sample tax-free coupon",
+   "target": "Visitors",
+   "benefit": "5% off at partner shops",
+   "how": "Show the app screen",
+   "start": "2026-12-01",
+   "end": "2027-01-31",
+   "url": "https://www.japan.travel/en/",
+   "source": "Sample · 2026-12-01"
+  },
+  {
+   "name": "Sample spring bus pass sale",
+   "target": "All ages",
+   "benefit": "Pass JPY 100 off",
+   "how": "Buy online in advance",
+   "start": "2027-03-01",
+   "end": "2027-04-30",
+   "url": "https://www.kyoto.travel/en/",
+   "source": "Sample · 2026-12-01"
+  },
+  {
+   "name": "Sample early-bird flight deal",
+   "target": "Members",
+   "benefit": "Round trip discount",
+   "how": "App coupon",
+   "start": "2026-10-01",
+   "end": "2026-11-30",
+   "url": "https://www.japan.travel/en/",
+   "source": "Sample · 2026-12-01"
+  },
+  {
+   "name": "Sample hotel flash sale",
+   "target": "All ages",
+   "benefit": "10% off one night",
+   "how": "Enter code at booking",
+   "start": "2026-12-01",
+   "end": "2026-12-20",
+   "url": "https://www.japan.travel/en/",
+   "source": "Sample · 2026-12-01"
+  }
+ ],
+ "sources": [
+  {
+   "fact": "Airport to Kyoto Station travel time and fare",
+   "url": "https://www.japan.travel/en/",
+   "checked": "2026-12-01",
+   "level": "official"
+  },
+  {
+   "fact": "City bus fares and day pass",
+   "url": "https://www.kyoto.travel/en/",
+   "checked": "2026-12-01",
+   "level": "official"
+  },
+  {
+   "fact": "Sightseeing information",
+   "url": "https://www.kyoto.travel/en/",
+   "checked": "2026-12-01",
+   "level": "official"
+  },
+  {
+   "fact": "Hotel price range per night",
+   "url": "https://www.japan.travel/en/",
+   "checked": "2026-12-01",
+   "level": "cross"
+  }
+ ]
+}
