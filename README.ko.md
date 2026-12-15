@@ -28,6 +28,12 @@
 
 <p align="center"><img src="assets/flow.gif" alt="trip.json이 입력되고, tripxl build가 돌고, 엑셀 홈 시트가 나타나며 기능 개수가 올라가요" width="88%"></p>
 
+## 전후 비교
+
+<p align="center"><img src="assets/before-after.png" alt="Before and after" width="100%"></p>
+
+왼쪽은 여행 JSON(입력), 오른쪽은 tripxl이 그 JSON으로 만든 .xlsx의 일정 시트를 Excel로 렌더한 모습이에요. `python analysis/before_after.py`로 다시 만들 수 있어요(Excel 또는 LibreOffice, PyMuPDF 필요).
+
 ## 🤔 왜 만들었나요
 
 여행 엑셀은 손으로 만들면 번거로워요. 표 꾸미기, 드롭다운, 예산 계산을 매번 똑같이 반복하게 돼요. tripxl은 데이터만 쓰면(또는 AI 도우미가 쓰게 하면) 워크북을 만들어 줘요. 결과는 평범한 엑셀 파일이에요. 고치고, 필터링하고, 공유할 수 있어요. 매크로도 애드인도 켤 게 없어요.

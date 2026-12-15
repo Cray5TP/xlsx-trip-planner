@@ -28,6 +28,12 @@
 
 <p align="center"><img src="assets/flow.gif" alt="A trip.json is typed, tripxl build runs, the Excel home sheet appears and the feature counters count up" width="88%"></p>
 
+## Before → After
+
+<p align="center"><img src="assets/before-after.png" alt="Before and after" width="100%"></p>
+
+Left: the trip as JSON (the tool's input). Right: the itinerary sheet of the .xlsx that tripxl built from it, rendered through Excel. Regenerate with `python analysis/before_after.py` (needs Excel or LibreOffice, and PyMuPDF).
+
 ## 🤔 Why
 
 Trip spreadsheets are tedious to build by hand: the same table styling, the same dropdowns, the same budget math, every time. With tripxl you only write the data (or ask an AI assistant to write it) and the workbook is generated. The result is plain Excel. You can edit it, filter it, share it. No macros, no add-ins, nothing to enable.
