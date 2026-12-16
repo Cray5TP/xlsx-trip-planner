@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.png" alt="JSON 파일 하나로 10개 시트짜리 엑셀 플래너. 엑셀 기본 기능 153개, 매크로 0개, 실측." width="100%"></p>
+<p align="center"><img src="assets/hero.ko.png" alt="JSON 파일 하나로 10개 시트짜리 엑셀 플래너. 엑셀 기본 기능 153개, 매크로 0개, 실측." width="100%"></p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-191919?style=flat-square" alt="MIT"></a>
@@ -21,16 +21,16 @@
 
 <p align="center"><a href="#-설치">🚀 설치</a> · <a href="#-결과">📊 결과</a> · <a href="#%EF%B8%8F-동작-방식">⚙️ 동작 방식</a> · <a href="#-claude-code-스킬">🤖 Claude Code 스킬</a> · <a href="README.md">🇺🇸 English</a></p>
 
-<p align="center"><img src="assets/results.png" alt="엑셀 16.0으로 그린 홈, 일정, 교통, 예산 시트" width="100%"></p>
+<p align="center"><img src="assets/results.ko.png" alt="엑셀 16.0으로 그린 홈, 일정, 교통, 예산 시트" width="100%"></p>
 
 > [!TIP]
 > **먼저 결과물을 보고 싶으세요?** [examples/kyoto_ko.xlsx](examples/kyoto_ko.xlsx)를 열어 보세요. ([영어](examples/kyoto_en.xlsx), [일본어](examples/kyoto_ja.xlsx)도 있어요.) [examples/kyoto.json](examples/kyoto.json)으로 만든 가상의 교토 4일 여행이에요.
 
-<p align="center"><img src="assets/flow.gif" alt="trip.json이 입력되고, tripxl build가 돌고, 엑셀 홈 시트가 나타나며 기능 개수가 올라가요" width="88%"></p>
+<p align="center"><img src="assets/flow.ko.gif" alt="trip.json이 입력되고, tripxl build가 돌고, 엑셀 홈 시트가 나타나며 기능 개수가 올라가요" width="88%"></p>
 
 ## 전후 비교
 
-<p align="center"><img src="assets/before-after.png" alt="Before and after" width="100%"></p>
+<p align="center"><img src="assets/before-after.ko.png" alt="적용 전과 후 비교" width="100%"></p>
 
 왼쪽은 여행 JSON(입력), 오른쪽은 tripxl이 그 JSON으로 만든 .xlsx의 일정 시트를 Excel로 렌더한 모습이에요. `python analysis/before_after.py`로 다시 만들 수 있어요(Excel 또는 LibreOffice, PyMuPDF 필요).
 
@@ -76,11 +76,11 @@ Python 3.10 이상이 필요해요. 의존 패키지는 `xlsxwriter`, `pillow`, 
 - **오류 셀 0개.** 엑셀 16.0이 파일을 열어 전체 재계산을 돌렸고 `#NAME?`, `#REF!`, `#DIV/0!`이 하나도 없었어요.
 
 <table><tr>
-<td width="50%"><img src="assets/fig1-features.png" alt="그림 1 xlsx 안의 기본 기능"><br><sub><b>그림 1</b> .xlsx 안에 든 것: 기본 기능 153개, 수식 241개, 매크로 0개.</sub></td>
-<td width="50%"><img src="assets/fig2-build-time.png" alt="그림 2 언어별 만드는 시간"><br><sub><b>그림 2</b> 만드는 시간, 20번 중앙값: 영어·한국어·일본어 177 / 202 / 183 ms.</sub></td>
+<td width="50%"><img src="assets/fig1-features.ko.png" alt="그림 1 xlsx 안의 기본 기능"><br><sub><b>그림 1</b> .xlsx 안에 든 것: 기본 기능 153개, 수식 241개, 매크로 0개.</sub></td>
+<td width="50%"><img src="assets/fig2-build-time.ko.png" alt="그림 2 언어별 만드는 시간"><br><sub><b>그림 2</b> 만드는 시간, 20번 중앙값: 영어·한국어·일본어 177 / 202 / 183 ms.</sub></td>
 </tr><tr>
-<td><img src="assets/fig3-languages.png" alt="그림 3 같은 JSON, 세 가지 라벨 언어"><br><sub><b>그림 3</b> 홈 시트를 영어·한국어·일본어로 만든 모습(엑셀로 그림).</sub></td>
-<td><img src="assets/fig4-errors.png" alt="그림 4 필드별 검증 오류"><br><sub><b>그림 4</b> 한 파일의 실수 2개를 필드 경로와 함께 한꺼번에 알려 줘요.</sub></td>
+<td><img src="assets/fig3-languages.ko.png" alt="그림 3 같은 JSON, 세 가지 라벨 언어"><br><sub><b>그림 3</b> 홈 시트를 영어·한국어·일본어로 만든 모습(엑셀로 그림).</sub></td>
+<td><img src="assets/fig4-errors.ko.png" alt="그림 4 필드별 검증 오류"><br><sub><b>그림 4</b> 한 파일의 실수 2개를 필드 경로와 함께 한꺼번에 알려 줘요.</sub></td>
 </tr></table>
 
 모든 페이지의 시트 미리보기는 [assets/previews](assets/previews)에 있어요. **Microsoft Excel 16.0**을 `win32com`으로 불러서 그렸어요 (`python analysis/make_previews.py`). 대신 쓸 수 있는 LibreOffice 경로도 코드에 있지만, 이 PC에 LibreOffice가 없어서 시험하지 못했어요.
