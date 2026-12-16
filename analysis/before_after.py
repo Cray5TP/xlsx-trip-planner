@@ -8,7 +8,16 @@ from PIL import Image, ImageDraw, ImageFont
 
 KO = "--ko" in sys.argv   # python analysis/before_after.py --ko -> before-after.ko.png only (Korean captions; the sheet panel is cut from the English before-after.png so no Excel is needed)
 T = lambda en, ko: ko if KO else en
-KO_FONT = "C:/Windows/Fonts/malgun.ttf"   # any Korean TTF; override with env KO_FONT
+KO_FONT = "C:/Windows/Fonts/NotoSansKR-VF.ttf"   # any Korean TTF; override with env KO_FONT
+
+
+def _ko(size, path=None, bold=False):
+    f = ImageFont.truetype(path or os.environ.get("KO_FONT", KO_FONT), size)
+    try:  # 가변 글꼴은 기본이 Thin이라 굵기를 지정한다
+        f.set_variation_by_name("Bold" if bold else "Medium" if size >= 24 else "Regular")
+    except (OSError, AttributeError):
+        pass  # 가변 글꼴이 아님
+    return f
 BG, PANEL, FG, DIM = (22, 24, 29), (13, 17, 23), (201, 209, 217), (125, 133, 144)
 RED, GREEN, AMBER = (255, 123, 114), (126, 231, 135), (240, 190, 90)
 W, M, PW = 1600, 20, 770  # image width, margin, panel width
@@ -21,7 +30,7 @@ def font(size, mono=True, extra=None):
              else ["segoeui.ttf", "arial.ttf", "DejaVuSans.ttf", "LiberationSans-Regular.ttf", "Helvetica.ttc"])
     for n in names:
         try:
-            return ImageFont.truetype(n, size)
+            return _ko(size, n) if KO and not mono else ImageFont.truetype(n, size)
         except OSError:
             pass
     return ImageFont.load_default()
