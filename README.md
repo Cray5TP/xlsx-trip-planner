@@ -26,6 +26,10 @@
 > [!TIP]
 > **Want to see it first?** Open [examples/kyoto_en.xlsx](examples/kyoto_en.xlsx) (also [Korean](examples/kyoto_ko.xlsx) and [Japanese](examples/kyoto_ja.xlsx)). It is a fictional 4-day Kyoto trip built from [examples/kyoto.json](examples/kyoto.json).
 
+## 🌱 New here?
+
+Planning a trip in a spreadsheet means building the same tables, dropdown lists and budget formulas over and over. tripxl does that boring part for you: you write your trip as a simple text file (or ask an AI assistant to write it), run one command, and get a ready-made Excel workbook with ten sheets, such as itinerary, map links, budget and packing list. It is for travellers who like spreadsheets, and for anyone who wants Excel files made by a program. The headline "153 native features, 0 macros" means everything in the file is a normal built-in Excel feature (tables, dropdowns, charts), not a hidden script, so you can open, edit and share it like any other Excel file with nothing to switch on.
+
 <p align="center"><img src="assets/flow.gif" alt="A trip.json is typed, tripxl build runs, the Excel home sheet appears and the feature counters count up" width="88%"></p>
 
 ## Before → After
@@ -75,6 +79,14 @@ Measured on 2026-12-14 with the bundled Kyoto example (19 itinerary rows, 4 food
 - **59.2 KB.** The whole workbook with one image.
 - **0 error cells.** Excel 16.0 opened the file, ran a full recalculation and found no `#NAME?`, `#REF!` or `#DIV/0!`.
 
+**How to read these numbers**
+
+- **Build time (ms).** How long making the workbook takes. About 0.2 s is instant for a person; it only matters if you build thousands of files.
+- **Native Excel features (153).** A count of real Excel objects inside the file. More means a richer sheet; what matters is that they are real features and not pictures.
+- **Macros: 0.** Good. A macro is a small program hidden in a file, and many people (and email filters) distrust it. 0 means the file is just data and formulas.
+- **Error cells: 0.** Good. Excel error cells look like `#NAME?` or `#REF!`. Zero means every formula worked when Excel recalculated.
+- **File size (59.2 KB).** Small enough to email.
+
 <table><tr>
 <td width="50%"><img src="assets/fig1-features.png" alt="Fig. 1 native features inside the xlsx"><br><sub><b>Fig. 1</b> What is inside the .xlsx: 153 native features, 241 formulas, 0 macros.</sub></td>
 <td width="50%"><img src="assets/fig2-build-time.png" alt="Fig. 2 build time per language"><br><sub><b>Fig. 2</b> Build time, median of 20: 177 / 202 / 183 ms for en / ko / ja.</sub></td>
@@ -122,6 +134,32 @@ Sheet previews of every page are in [assets/previews](assets/previews). They wer
 - **Benchmark scope.** One machine, one example trip, 20 runs. Build time grows with rows; I did not measure large trips.
 - **Weekday names follow your Excel language**, because dates use a native Excel date format.
 - `src/tripxl/xl.py` (openpyxl styling helpers) is optional and not used by the builder, except `gsearch`.
+
+## 📖 Words used here
+
+- **JSON.** A plain text way of writing structured information, such as a trip's dates and places. It is the input here.
+- **.xlsx / workbook / sheet.** An Excel file, the whole file, and one tab inside it.
+- **Itinerary.** The day-by-day plan of where you go and what you do.
+- **Macro / VBA.** A small program hidden inside an Excel file. `vbaProject` is the part of the file that holds it; this tool never makes one.
+- **Native feature.** Something Excel itself provides (table, dropdown, chart), as opposed to an image or add-in.
+- **Table.** An Excel table: a block of cells that you can sort and filter.
+- **Data validation / dropdown.** A cell that only lets you pick from a list.
+- **Conditional formatting / chips / data bars.** Cell colours or bars that change automatically with the value, such as a coloured label for "booked".
+- **Sparkline.** A tiny chart that fits inside one cell.
+- **Doughnut (donut) chart.** A ring-shaped chart showing shares of a total, used for the budget.
+- **Formula / recalculate.** A cell that calculates from other cells; recalculating makes Excel refresh all of them.
+- **Defined name (`FX`, `PEOPLE`).** A nickname for a cell, so formulas can say `FX` instead of a cell address.
+- **Hyperlink / `HYPERLINK()`.** A clickable link; here mostly to maps.
+- **Exchange rate (`fx`).** How much of your home money equals a set amount of the trip's money.
+- **D-day.** The number of days left until the trip starts.
+- **Schema / validation.** The list of allowed fields in the JSON, and the check that your file follows it. Mistakes are reported with their exact location.
+- **Median / warm-up.** The middle result of many runs, after one practice run to avoid start-up slowness.
+- **CLI.** A program you run by typing a command in a terminal.
+- **`pip install`.** The standard way to download and set up a Python package.
+- **xlsxwriter / openpyxl / Pillow / jsonschema.** Free Python tools for writing Excel files, reading them back, handling pictures and checking JSON.
+- **Claude Code skill.** A folder of instructions that teaches the Claude Code assistant how to use this tool.
+- **MIT license.** You may use and change the code for free.
+- **Tests (pytest).** Small programs that check the code still works.
 
 ## ⭐ If this helped
 
